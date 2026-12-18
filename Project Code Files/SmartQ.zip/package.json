@@ -1,0 +1,18 @@
+{
+  "name": "smartq-mern",
+  "version": "2.0.0",
+  "private": true,
+  "description": "SmartQ — Full MERN Stack Application (MongoDB + Express.js + React.js + Node.js)",
+  "scripts": {
+    "start": "node start.js",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:server": "npm --prefix backend run dev",
+    "dev:client": "npm --prefix frontend run dev",
+    "start:server": "npm --prefix backend start",
+    "build:client": "npm --prefix frontend run build",
+    "lint:client": "npm --prefix frontend run lint",
+    "migrate:sqlite": "npm --prefix backend run migrate:sqlite",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend test"
+  }
+}
